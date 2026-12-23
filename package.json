@@ -45,7 +45,7 @@
     "oxfmt": "latest",
     "oxlint": "latest",
     "oxlint-tsgolint": "latest",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "devEngines": {
     "packageManager": {
